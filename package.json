@@ -16,10 +16,19 @@
     "branch",
     "sync",
     "automation",
-    "cli"
+    "cli",
+    "workflow",
+    "devtools"
   ],
-  "author": "",
+  "author": "Oluwaferanmi Adeniji <https://github.com/spiderocious>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spiderocious/pullee.git"
+  },
+  "bugs": {
+    "url": "https://github.com/spiderocious/pullee/issues"
+  },
   "dependencies": {
     "chalk": "^4.1.2",
     "commander": "^11.1.0",
